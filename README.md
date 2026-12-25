@@ -8,7 +8,7 @@ A mobile-friendly, interactive data analytics web application built with **Pytho
 A mobile-friendly, interactive data analytics web application built with **Python**, **Pandas**, and **Streamlit**. This project transforms raw, messy sales records into an automated, real-time executive dashboard.
 
 ## 🔗 Live Demo
-👉 **[View Live Interactive Dashboard]([YOUR_STREAMLIT_APP_LINK_HERE](https://mohitsalesdashboard-zlghnhpdxtydgcak2rcqdd.streamlit.app/))**
+👉 **[View Live Interactive Dashboard]([https://mohitsalesdashboard-zlghnhpdxtydgcak2rcqdd.streamlit.app/]
 
 ---
 
