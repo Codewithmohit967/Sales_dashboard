@@ -1,0 +1,101 @@
+Order ID ,Order_Date,Region/Zone,Product Name,Qty,Unit Price,Sales Channel,Order Status,Customer_Notes
+ORD-1001,24/11/2025,north ,Wireless Mouse,12,134.64,online,completed,rating: 2 stars - delayed shipping
+ORD-1002,"Dec 13, 2025",,wireless mouse,10,198.54,Online,Completed,"4/5 rating, paid via UPI"
+ORD-1003,2025.04.30,,,1,259.14,Partner,Done,   
+ORD-1004,,Central,,5,$367.10,Online,Unknown,VIP client | discount=15% | follow up needed
+ORD-1005,2025-12-24,WEST,"Monitor 27""",5,82.63,,Pending,rating: 2 stars - delayed shipping
+ORD-1006,17/02/2025,WEST,wireless mouse,6,383.66,B2B,Pending,Customer rated 5/5; applied 10% promo code
+ORD-1007,"Aug 24, 2025",,wireless mouse,15,"INR 14,373",B2B,Pending,
+ORD-1008,2025.10.23,South,wireless mouse,1,$302.65,,Pending,rating: 2 stars - delayed shipping
+ORD-1009,,north ,Laptop Stand,5,212.23,,Pending,VIP client | discount=15% | follow up needed
+ORD-1010,2025-07-09,west,USB-C Hub,11,131.14,Partner,Done,rating: 2 stars - delayed shipping
+ord_1011,08/11/2025,SOUTH,HD Webcam,12,121.49,Wholesale,Cancelled,No issues. Rating 5
+ORD-1012,"Nov 24, 2025",,USB-C Hub,11,$156.06,,Unknown,Customer rated 5/5; applied 10% promo code
+ORD-1013,2025.04.28,North,"Monitor 27""",7,131.47,online,Refunded,
+ORD-1014,,Central,Laptop Stand,two,"INR 31,987",Partner,Cancelled,VIP client | discount=15% | follow up needed
+ORD-1015,2025-05-16,SOUTH,USB-C Hub,12,259.2,Retail Store,Done,   
+ORD-1016,26/10/2025,WEST,"Monitor 27""",4,$448.84,online,Refunded,Returned due to damaged box; rating: 1/5
+ORD-1017,"Feb 16, 2025",North,wireless mouse,3,TBD,,Done,   
+ORD-1018,2025.11.02,north ,Laptop Stand,7,274.21,Wholesale,Refunded,No issues. Rating 5
+ORD-1019,,North,wireless mouse,-3,311.54,B2B,Unknown,No issues. Rating 5
+ORD-1020,2025-11-25,west,wireless mouse,5,$204.12,Wholesale,Completed,No issues. Rating 5
+ORD-1021,14/09/2025,SOUTH,HD Webcam,15,"INR 4,903",Partner,Pending,"4/5 rating, paid via UPI"
+ord_1022,"Mar 20, 2025",west,Mechanical Keyboard,9,429.77,B2B,Completed,
+ORD-1023,2025.09.08,North,wireless mouse,,419.16,,Unknown,No issues. Rating 5
+ORD-1024,,North,USB-C Hub,15,$261.80,Online,Completed,Returned due to damaged box; rating: 1/5
+ORD-1025,2025-02-05,,Mechanical Keyboard,3,301.99,B2B,completed,No issues. Rating 5
+ORD-1026,28/09/2025,N/A,Laptop Stand,4,419.08,,Done,"4/5 rating, paid via UPI"
+ORD-1027,"Jun 09, 2025",WEST,"Monitor 27""",8,406.33,Wholesale,Completed,"4/5 rating, paid via UPI"
+ORD-1028,2025.04.26,north ,"Monitor 27""",two,$24.15,B2B,completed,"4/5 rating, paid via UPI"
+ORD-1029,,north ,Wireless Mouse,4,44.32,Online,Unknown,
+ORD-1030,2025-02-06,,USB-C Hub,5,306.01,online,Refunded,VIP client | discount=15% | follow up needed
+ORD-1031,20/10/2025,N/A,Webcam HD,4,356.31,,Cancelled,"4/5 rating, paid via UPI"
+ORD-1032,"Feb 18, 2025",north ,Laptop Stand,6,$199.26,Wholesale,Unknown,Customer rated 5/5; applied 10% promo code
+ord_1033,2025.12.11,north ,Wireless Mouse,7,331.77,,Unknown,rating: 2 stars - delayed shipping
+ORD-1034,,South,USB-C Hub,9,TBD,Wholesale,completed,No issues. Rating 5
+ORD-1035,2025-08-25,South,wireless mouse,8,"INR 29,319",,Refunded,rating: 2 stars - delayed shipping
+ORD-1036,26/01/2025,,Wireless Mouse,2,$417.97,,completed,VIP client | discount=15% | follow up needed
+ORD-1037,"Jul 28, 2025",Central,Webcam HD,4,391.12,Online,completed,   
+ORD-1038,2025.01.02,WEST,27-inch Monitor,-3,418.04,,Cancelled,No issues. Rating 5
+ORD-1039,,,Webcam HD,3,97.61,online,Completed,Customer rated 5/5; applied 10% promo code
+ORD-1040,2025-06-10,North,Wireless Mouse,10,$222.40,,Refunded,VIP client | discount=15% | follow up needed
+ORD-1041,30/01/2025,,wireless mouse,14,95.83,B2B,Completed,"4/5 rating, paid via UPI"
+ORD-1042,"Jul 26, 2025",north ,,two,"INR 9,768",B2B,Completed,rating: 2 stars - delayed shipping
+ORD-1043,2025.08.03,N/A,,9,152.62,Retail Store,completed,
+ord_1044,,East,Laptop Stand,3,$307.19,Retail Store,Cancelled,
+ORD-1045,2025-02-07,North,Webcam HD,10,449.33,Online,Completed,"4/5 rating, paid via UPI"
+ORD-1046,17/09/2025,East,Mechanical Keyboard,,420.97,Online,completed,
+ORD-1047,"May 26, 2025",SOUTH,Webcam HD,14,251.3,Retail Store,Refunded,Customer rated 5/5; applied 10% promo code
+ORD-1048,2025.12.08,,27-inch Monitor,15,$303.57,online,Pending,rating: 2 stars - delayed shipping
+ORD-1049,,,Mechanical Keyboard,5,"INR 11,005",online,Done,
+ORD-1050,2025-04-15,East,HD Webcam,999,227.51,,Completed,rating: 2 stars - delayed shipping
+ORD-1051,21/11/2025,WEST,27-inch Monitor,1,TBD,,completed,No issues. Rating 5
+ORD-1052,"Mar 24, 2025",Central,HD Webcam,12,$201.04,Online,Completed,rating: 2 stars - delayed shipping
+ORD-1053,2025.12.20,SOUTH,HD Webcam,1,378.05,B2B,Refunded,VIP client | discount=15% | follow up needed
+ORD-1054,,SOUTH,Wireless Mouse,5,173.62,,Unknown,Customer rated 5/5; applied 10% promo code
+ord_1055,2025-07-03,South,USB-C Hub,11,59.72,,Refunded,   
+ORD-1056,14/11/2025,SOUTH,USB-C Hub,two,$391.10,,Unknown,VIP client | discount=15% | follow up needed
+ORD-1057,"Jul 31, 2025",North,Mechanical Keyboard,-3,335.41,Retail Store,Unknown,   
+ORD-1058,2025.12.09,South,27-inch Monitor,3,357.51,Online,Cancelled,Customer rated 5/5; applied 10% promo code
+ORD-1059,,South,USB-C Hub,14,414.53,Retail Store,Pending,"4/5 rating, paid via UPI"
+ORD-1060,2025-04-25,North,USB-C Hub,7,$157.79,,Completed,No issues. Rating 5
+ORD-1061,29/06/2025,,Laptop Stand,11,441.8,B2B,Pending,Customer rated 5/5; applied 10% promo code
+ORD-1062,"Mar 01, 2025",East,Mechanical Keyboard,10,433.7,Retail Store,Completed,rating: 2 stars - delayed shipping
+ORD-1063,2025.11.02,WEST,"Monitor 27""",12,"INR 28,568",Wholesale,Refunded,rating: 2 stars - delayed shipping
+ORD-1064,,N/A,USB-C Hub,5,$34.31,Wholesale,Completed,"4/5 rating, paid via UPI"
+ORD-1065,2025-07-06,WEST,wireless mouse,11,415.54,B2B,Pending,rating: 2 stars - delayed shipping
+ord_1066,03/06/2025,,27-inch Monitor,11,192.65,Wholesale,Done,No issues. Rating 5
+ORD-1067,"Oct 11, 2025",SOUTH,USB-C Hub,7,304.24,Wholesale,Done,VIP client | discount=15% | follow up needed
+ORD-1068,2025.11.12,N/A,27-inch Monitor,7,$253.35,Online,Pending,No issues. Rating 5
+ORD-1069,,WEST,,,278.9,Retail Store,Cancelled,Returned due to damaged box; rating: 1/5
+ORD-1070,2025-08-15,South,HD Webcam,two,"INR 17,667",,Done,VIP client | discount=15% | follow up needed
+ORD-1071,04/12/2025,north ,27-inch Monitor,9,303.78,B2B,Pending,rating: 2 stars - delayed shipping
+ORD-1072,"May 01, 2025",East,USB-C Hub,13,$101.62,Online,Completed,"4/5 rating, paid via UPI"
+ORD-1073,2025.09.01,N/A,wireless mouse,8,195.28,Partner,Refunded,"4/5 rating, paid via UPI"
+ORD-1074,,WEST,Webcam HD,7,121.13,Partner,Done,Customer rated 5/5; applied 10% promo code
+ORD-1075,2025-02-24,WEST,USB-C Hub,3,364.79,Partner,Refunded,Returned due to damaged box; rating: 1/5
+ORD-1076,26/01/2025,,USB-C Hub,-3,$414.10,Online,Cancelled,VIP client | discount=15% | follow up needed
+ord_1077,"Aug 26, 2025",,HD Webcam,10,"INR 12,242",,Cancelled,   
+ORD-1078,2025.10.08,Central,Mechanical Keyboard,12,389.75,Wholesale,Pending,"4/5 rating, paid via UPI"
+ORD-1079,,East,HD Webcam,8,287.64,Retail Store,Cancelled,rating: 2 stars - delayed shipping
+ORD-1080,2025-05-27,South,27-inch Monitor,6,$154.07,B2B,Completed,VIP client | discount=15% | follow up needed
+ORD-1081,19/03/2025,South,Laptop Stand,12,81.47,online,Completed,   
+ORD-1082,"Jul 28, 2025",west,HD Webcam,8,195.86,online,Unknown,   
+ORD-1083,2025.07.19,N/A,Wireless Mouse,14,398.09,B2B,Cancelled,Returned due to damaged box; rating: 1/5
+ORD-1084,,west,27-inch Monitor,two,$342.76,,Unknown,   
+ORD-1085,2025-10-03,,,15,TBD,online,Pending,   
+ORD-1086,06/09/2025,North,Laptop Stand,6,305.96,,Cancelled,VIP client | discount=15% | follow up needed
+ORD-1087,"Aug 28, 2025",SOUTH,,9,26.73,Wholesale,Refunded,Customer rated 5/5; applied 10% promo code
+ord_1088,2025.02.12,WEST,Mechanical Keyboard,14,$215.84,Online,Pending,   
+ORD-1089,,South,Webcam HD,6,161.81,Wholesale,Pending,   
+ORD-1090,2025-05-10,north ,Webcam HD,1,340.83,Online,Pending,"4/5 rating, paid via UPI"
+ORD-1091,29/11/2025,north ,Wireless Mouse,13,"INR 2,280",online,completed,Customer rated 5/5; applied 10% promo code
+ORD-1092,"Nov 15, 2025",SOUTH,USB-C Hub,,$69.91,Partner,Completed,"4/5 rating, paid via UPI"
+ORD-1093,2025.08.27,East,"Monitor 27""",3,278.56,Partner,Done,rating: 2 stars - delayed shipping
+ORD-1094,,East,wireless mouse,10,26.17,Retail Store,Refunded,   
+ORD-1095,2025-07-23,South,wireless mouse,-3,272.56,,Done,"4/5 rating, paid via UPI"
+ORD-1003,2025.04.30,,,1,259.14,Partner,Done,   
+ord_1011,08/11/2025,SOUTH,HD Webcam,12,121.49,Wholesale,Cancelled,No issues. Rating 5
+ORD-1026,28/09/2025,N/A,Laptop Stand,4,419.08,,Done,"4/5 rating, paid via UPI"
+ORD-1041,30/01/2025,,wireless mouse,14,95.83,B2B,Completed,"4/5 rating, paid via UPI"
+ORD-1061,29/06/2025,,Laptop Stand,11,441.8,B2B,Pending,Customer rated 5/5; applied 10% promo code
